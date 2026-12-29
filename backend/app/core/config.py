@@ -9,6 +9,8 @@ class Settings(BaseSettings):
     qdrant_url: str
     qdrant_api_key: SecretStr
     log_level: str = "INFO"  # NEW
+    cohere_api_key: SecretStr | None = None  # NEW (Settings class ke andar)
+
 
 
 settings = Settings()  # NEW
