@@ -1,0 +1,6 @@
+# NEW: Secrets, Python cache/venv, and macOS files
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
