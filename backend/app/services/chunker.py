@@ -26,3 +26,4 @@ def chunk_pages(pages: list[ParsedPage], doc_name: str) -> list[DocumentChunk]: 
                 if text := para.strip():  # NEW
                     chunks.append(DocumentChunk(chunk_id=str(uuid.uuid4()), doc_name=doc_name, page_number=page.page_number, section=section, text=text, parent_text=parent))  # NEW
     return chunks  # NEW
+
